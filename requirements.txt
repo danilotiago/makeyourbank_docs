@@ -1,0 +1,5 @@
+# Pinado de proposito: o time do Material avisou (fev/2026) que o MkDocs 2.0
+# remove o sistema de plugins sem caminho de migracao. Ficamos no 1.x.
+mkdocs>=1.6,<2
+mkdocs-material>=9.6,<10
+mkdocs-static-i18n>=1.3,<2

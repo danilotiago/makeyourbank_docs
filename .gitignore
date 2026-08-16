@@ -1,0 +1,25 @@
+# mkdocs
+site/
+.cache/
+
+# python
+.venv/
+venv/
+__pycache__/
+
+# java
+target/
+build/
+*.class
+.gradle/
+
+# ide
+.idea/
+.vscode/
+*.iml
+
+# os
+.DS_Store
+
+# lixo temporario (apagar pelo Finder)
+_to_delete/

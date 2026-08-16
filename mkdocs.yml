@@ -1,0 +1,113 @@
+site_name: makeyourbank
+site_description: Um sistema de pagamentos de referência. Decisões de engenharia, trade-offs e postmortems de um banco que não existe.
+site_author: Danilo Tiago
+# TODO: troque <SEU-USUARIO> pelo seu usuario do GitHub
+site_url: https://<SEU-USUARIO>.github.io/makeyourbank/
+repo_url: https://github.com/<SEU-USUARIO>/makeyourbank
+repo_name: makeyourbank
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt-BR
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Mudar para o modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para o modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      lang:
+        - pt
+        - en
+  - tags
+  - i18n:
+      docs_structure: suffix
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: pt-BR
+          name: Português
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: A reference payment system. Engineering decisions, trade-offs and postmortems from a bank that does not exist.
+          nav_translations:
+            Início: Home
+            Casos: Cases
+            Decisões: Decisions
+            Arquitetura: Architecture
+            Sobre: About
+            Modelo de caso: Case template
+            Modelo de ADR: ADR template
+            Contexto do sistema: System context
+            Requisitos não funcionais: Non-functional requirements
+            "001 - Saldo não é uma coluna": "001 - Balance is not a column"
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Início: index.md
+  - Casos:
+      - cases/index.md
+      - "001 - Saldo não é uma coluna": cases/001-balance-is-not-a-column.md
+      - Modelo de caso: cases/case-template.md
+  - Decisões:
+      - decisions/index.md
+      - Modelo de ADR: decisions/adr-template.md
+  - Arquitetura:
+      - architecture/index.md
+      - Contexto do sistema: architecture/context.md
+      - Requisitos não funcionais: architecture/nfrs.md
+  - Tags: tags.md
+  - Sobre: about.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/<SEU-PERFIL>
+    - icon: fontawesome/brands/github
+      link: https://github.com/<SEU-USUARIO>
