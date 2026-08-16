@@ -24,7 +24,19 @@ Essa experiência é a razão de este site existir e também a razão de ele pre
 
 Engenheiro sênior é contratado por código. Staff, tech lead e arquiteto são contratados por julgamento sob restrição, e julgamento só é visível por escrito. Por isso o artefato aqui é o documento. O repositório existe para provar que o documento não é teoria.
 
+## Os repositórios
+
+O projeto é dividido em três repositórios:
+
+| Repositório | O que é |
+|---|---|
+| [makeyourbank_docs](https://github.com/danilotiago/makeyourbank_docs) | Este site: casos, ADRs, arquitetura, requisitos |
+| [makeyourbank_backend](https://github.com/danilotiago/makeyourbank_backend) | O sistema: ledger, contas, transferências |
+| [makeyourbank_frontend](https://github.com/danilotiago/makeyourbank_frontend) | Interface |
+
+Todo caso aponta para o commit ou o módulo do backend que sustenta o que está escrito. Documento sem código que o comprove é opinião.
+
 ## Contato
 
-- LinkedIn: [linkedin.com/in/<SEU-PERFIL>](https://www.linkedin.com/in/<SEU-PERFIL>)
-- GitHub: [github.com/<SEU-USUARIO>](https://github.com/<SEU-USUARIO>)
+- LinkedIn: [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/)
+- GitHub: [github.com/danilotiago](https://github.com/danilotiago)

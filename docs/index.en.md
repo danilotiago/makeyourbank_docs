@@ -44,4 +44,4 @@ Two rules keep this honest:
 
 ---
 
-*Danilo Tiago, Senior Software Engineer. [LinkedIn](https://www.linkedin.com/in/<SEU-PERFIL>) · [About this project](about.md)*
+*Danilo Tiago, Senior Software Engineer. [LinkedIn](https://www.linkedin.com/in/danilo-tiago-933254108) · [About this project](about.md) · Code: [backend](https://github.com/danilotiago/makeyourbank_backend) · [frontend](https://github.com/danilotiago/makeyourbank_frontend)*

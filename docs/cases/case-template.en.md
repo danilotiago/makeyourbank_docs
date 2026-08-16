@@ -13,7 +13,7 @@ tags:
 | **Date** | YYYY-MM-DD |
 | **Area** | Data / Concurrency / Event-driven / AI / Observability / Security |
 | **Related ADRs** | [ADR-000X](../decisions/index.md) |
-| **Code** | `link to the commit or module that proves it` |
+| **Code** | link to the commit or module in [makeyourbank_backend](https://github.com/danilotiago/makeyourbank_backend) that proves it |
 
 ## Context
 

@@ -13,7 +13,7 @@ tags:
 | **Data** | AAAA-MM-DD |
 | **Área** | Dados / Concorrência / Eventos / IA / Observabilidade / Segurança |
 | **ADRs relacionados** | [ADR-000X](../decisions/index.md) |
-| **Código** | `link para o commit ou módulo que comprova` |
+| **Código** | link para o commit ou módulo em [makeyourbank_backend](https://github.com/danilotiago/makeyourbank_backend) que comprova |
 
 ## Contexto
 

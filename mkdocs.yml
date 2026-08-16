@@ -1,10 +1,9 @@
 site_name: makeyourbank
 site_description: Um sistema de pagamentos de referência. Decisões de engenharia, trade-offs e postmortems de um banco que não existe.
 site_author: Danilo Tiago
-# TODO: troque <SEU-USUARIO> pelo seu usuario do GitHub
-site_url: https://<SEU-USUARIO>.github.io/makeyourbank/
-repo_url: https://github.com/<SEU-USUARIO>/makeyourbank
-repo_name: makeyourbank
+site_url: https://danilotiago.github.io/makeyourbank_docs/
+repo_url: https://github.com/danilotiago/makeyourbank_docs
+repo_name: danilotiago/makeyourbank_docs
 edit_uri: edit/main/docs/
 
 theme:
@@ -108,6 +107,6 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/<SEU-PERFIL>
+      link: https://www.linkedin.com/in/danilo-tiago-933254108
     - icon: fontawesome/brands/github
-      link: https://github.com/<SEU-USUARIO>
+      link: https://github.com/danilotiago

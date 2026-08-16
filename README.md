@@ -4,7 +4,7 @@ Um sistema de pagamentos de referência, construído como laboratório. Um banco
 
 **O documento é a entrega. O código é a evidência.**
 
-📖 **Site:** https://<SEU-USUARIO>.github.io/makeyourbank/ (PT) · `/en/` (EN)
+📖 **Site:** https://danilotiago.github.io/makeyourbank_docs/ (PT) · `/en/` (EN)
 
 ## Estrutura
 

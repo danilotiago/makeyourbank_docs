@@ -24,7 +24,19 @@ That experience is the reason this site exists and also the reason it has to be 
 
 Senior engineers are hired for code. Staff engineers, tech leads and architects are hired for judgment under constraints, and judgment is only visible in writing. So the artifact here is the document. The repository exists to prove the document is not theory.
 
+## The repositories
+
+The project is split across three repositories:
+
+| Repository | What it is |
+|---|---|
+| [makeyourbank_docs](https://github.com/danilotiago/makeyourbank_docs) | This site: cases, ADRs, architecture, requirements |
+| [makeyourbank_backend](https://github.com/danilotiago/makeyourbank_backend) | The system: ledger, accounts, transfers |
+| [makeyourbank_frontend](https://github.com/danilotiago/makeyourbank_frontend) | Interface |
+
+Every case links to the commit or module in the backend that backs up what is written. A document with no code behind it is an opinion.
+
 ## Contact
 
-- LinkedIn: [linkedin.com/in/<SEU-PERFIL>](https://www.linkedin.com/in/<SEU-PERFIL>)
-- GitHub: [github.com/<SEU-USUARIO>](https://github.com/<SEU-USUARIO>)
+- LinkedIn: [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/)
+- GitHub: [github.com/danilotiago](https://github.com/danilotiago)
