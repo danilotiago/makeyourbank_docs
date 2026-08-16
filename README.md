@@ -1,24 +1,40 @@
 # makeyourbank
 
-A reference payment system, built as a lab. A fictional bank where real engineering problems from payments, credit and fraud get reproduced, decided, measured and written down.
+Um sistema de pagamentos de referência, construído como laboratório. Um banco fictício onde problemas reais de pagamentos, crédito e fraude são reproduzidos, decididos, medidos e documentados.
 
-**The document is the deliverable. The code is the evidence.**
+**O documento é a entrega. O código é a evidência.**
 
-📖 **Docs site:** https://<SEU-USUARIO>.github.io/makeyourbank/
+📖 **Site:** https://<SEU-USUARIO>.github.io/makeyourbank/ (PT) · `/en/` (EN)
 
-## Repository layout
+## Estrutura
 
 ```
 docs/
-  index.md            landing page, index of all cases
-  cases/              long form: one engineering problem each
-  decisions/          ADRs, one page per decision
-  architecture/       C4 diagrams and NFRs
-mkdocs.yml            site config and navigation menu
-.github/workflows/    builds and publishes the site on push to main
+  index.md              home em portugues (idioma padrao)
+  index.en.md           mesma pagina em ingles
+  cases/                formato longo: um problema de engenharia por caso
+  decisions/            ADRs, uma pagina por decisao
+  architecture/         diagramas C4 e requisitos nao funcionais
+mkdocs.yml              config, menu e configuracao de idiomas
+.github/workflows/      builda e publica o site a cada push na main
 ```
 
-## Running the docs locally
+## Como funciona o bilíngue
+
+Sufixo no nome do arquivo, com o **português como padrão**:
+
+| Arquivo | Vira |
+|---|---|
+| `docs/cases/001-foo.md` | `/cases/001-foo/` (português) |
+| `docs/cases/001-foo.en.md` | `/en/cases/001-foo/` (inglês) |
+
+Página sem tradução cai automaticamente no idioma padrão, com a navegação já traduzida. Ou seja: nada quebra se um `.en.md` faltar, mas a meta aqui é que não falte.
+
+Os rótulos do menu são traduzidos em `mkdocs.yml`, no bloco `nav_translations` da língua `en`. Ao adicionar uma página nova ao `nav`, adicione também a tradução do rótulo lá.
+
+## Rodando local
+
+Sempre a partir da **raiz** do projeto (não de dentro de `docs/`):
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
@@ -26,21 +42,23 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
-Then open http://127.0.0.1:8000
+Abre em http://127.0.0.1:8000 (português) e http://127.0.0.1:8000/en/ (inglês).
 
-## Publishing
+## Publicando
 
-Push to `main`. The workflow builds the site and deploys it to GitHub Pages.
+Push na `main`. O workflow builda e publica no GitHub Pages.
 
-One-time setup on GitHub: **Settings → Pages → Source: GitHub Actions**.
+Configuração única no GitHub: **Settings → Pages → Source: GitHub Actions**.
 
-## Adding a case
+## Adicionando um caso
 
-1. Copy `docs/cases/case-template.md` to `docs/cases/NNN-short-title.md`
-2. Add it to the `nav:` in `mkdocs.yml` and to the tables in `docs/index.md` and `docs/cases/index.md`
-3. Write the ADR in `docs/decisions/` if the case produced a decision
-4. Do not publish without the "How I proved it" section filled in
+1. Copie `docs/cases/case-template.md` para `docs/cases/NNN-titulo-curto.md` (PT)
+2. Copie `docs/cases/case-template.en.md` para `docs/cases/NNN-titulo-curto.en.md` (EN)
+3. Adicione ao `nav:` do `mkdocs.yml` e ao `nav_translations` da língua `en`
+4. Adicione a linha nas tabelas de `docs/index.md` e `docs/cases/index.md` (e nos `.en.md` equivalentes)
+5. Escreva o ADR em `docs/decisions/` se o caso gerou uma decisão
+6. Não publique sem a seção "Como eu provei" preenchida
 
 ---
 
-*Danilo Tiago. Not affiliated with, and not describing, any employer past or present.*
+*Danilo Tiago. Sem vínculo com, e sem descrever, qualquer empregador passado ou presente.*
