@@ -11,7 +11,7 @@ tags:
     Este caso está em andamento. Só o esqueleto: as seções abaixo são as perguntas a responder, não as respostas.
 
 !!! abstract "Em uma linha"
-    <TODO: uma frase. Problema + decisão. Essa linha vira o post.>
+    <TODO: uma frase. Problema + decisão.>
 
 | | |
 |---|---|

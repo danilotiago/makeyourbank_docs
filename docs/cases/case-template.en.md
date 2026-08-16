@@ -6,7 +6,7 @@ tags:
 # Case NNN: <short title, written as a claim>
 
 !!! abstract "In one line"
-    <The problem and the decision, in a single sentence. This line is what goes on LinkedIn.>
+    <The problem and the decision, in a single sentence. This line is the summary of the case and is what appears in the index on the home page.>
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ tags:
 
 ## The problem
 
-<What actually breaks. Not "we might have a race condition" but "under N concurrent requests, X happened, here is the log line". If you have not seen it break, go and make it break before writing this section.>
+<What actually breaks. Not "we might have a race condition" but "under N concurrent requests, X happened, here is the log line". If the problem has not been observed, it needs to be reproduced before this section is written.>
 
 ## Constraints and NFRs
 
@@ -40,7 +40,7 @@ tags:
 | B | | | | |
 | C (do nothing) | | | | |
 
-<Always include the "do nothing" option. Sometimes it wins, and saying so is a strong signal.>
+<Always include the "do nothing" option. Sometimes it wins, and recording that matters as much as recording a change.>
 
 ## Decision
 
@@ -48,7 +48,7 @@ tags:
 
 ## How I proved it
 
-<The mandatory section. A load test, a benchmark, a p99 before and after, a count of lost updates. Include the command, the raw output, and the chart if there is one. This is the section that separates this from a summary of someone else's blog post.>
+<The mandatory section. A load test, a benchmark, a p99 before and after, a count of lost updates. Include the command, the raw output, and the chart if there is one. Without this section the case is just an opinion.>
 
 ```
 paste the actual command and output here
@@ -74,7 +74,7 @@ paste the actual command and output here
 
 ## What I would do differently
 
-<Write this honestly. "I got the isolation level wrong on the first attempt" is the most credible sentence you can publish.>
+<What was found out too late. Wrong turns belong here: they are the part of the document that cannot be reconstructed afterwards.>
 
 ## References
 

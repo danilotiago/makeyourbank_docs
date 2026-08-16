@@ -3,30 +3,53 @@ hide:
   - navigation
 ---
 
-# About
+# About the project
 
-## What this is
+## What makeyourbank is
 
-makeyourbank is a fictional retail bank that I build and break on purpose.
+A fictional retail bank, built to serve as an engineering lab.
 
-I am a senior software engineer with 12+ years in payments, credit and fraud prevention: Santander, Itaú, MagaluBank (where I helped build PIX from the ground up) and currently Mercado Livre, on account security and antifraud.
+The system implements what a bank does at its core: a double-entry ledger, accounts, money movement between them, settlement with external systems, and identity verification. Every new capability arrives the same way: a concrete problem, the options weighed, a recorded decision, and a measurement that backs it up.
 
-That experience is the reason this site exists and also the reason it has to be fictional. The interesting problems in a bank are never public. This is where I can write them down.
+## Why it exists
 
-## The rules I hold myself to
+Financial systems are the best place to study concurrency, consistency, idempotency and auditability, and the worst place to experiment. Other people's money is not a test environment.
 
-- **The company is invented. The problem is not.** Every case starts from something I have actually met in a production payment system, or from a failure mode I deliberately reproduce to see it happen.
-- **No employer of mine is described here.** No architecture, metric, incident or internal decision from any company I have worked for appears on this site.
-- **Nothing ships without a measurement.** A case that does not end with a number I produced myself is not finished.
-- **I write it, then I get it reviewed.** The English is mine, mistakes included.
+A fictional bank removes the constraint without removing the problem. Here you can force a race condition, break the conservation of money, kill a node in the middle of a transfer, and watch exactly what happens. What would be an incident in a real system is a chapter here.
 
-## Why the writing matters more than the code
+## Scope
 
-Senior engineers are hired for code. Staff engineers, tech leads and architects are hired for judgment under constraints, and judgment is only visible in writing. So the artifact here is the document. The repository exists to prove the document is not theory.
+**In:**
+
+- Double-entry ledger, accounts and balances
+- Money movement between accounts, with idempotency and reprocessing
+- Settlement with external payment schemes
+- Fraud prevention across the account lifecycle
+- Observability, SLOs and incident response
+
+**Out:**
+
+- Credit, FX and investment products
+- Real regulatory compliance: the regulatory constraints here are simulated, not certified
+- A complete customer-facing interface
+- Any real person's data
+
+## How the documentation works
+
+| Artifact | When it is written | What it answers |
+|---|---|---|
+| [Case](cases/index.md) | Afterwards, with the result measured | What broke, what was decided, and what it cost |
+| [ADR](decisions/index.md) | At the moment of the decision | What was chosen and why the alternatives lost |
+| [Architecture](architecture/index.md) | Continuously | How the system is designed and under which constraints |
+
+## House rules
+
+- **The company is invented. The problems are not.** Every case starts from a real failure mode of payment systems, reproduced here to be observed.
+- **Nothing is published without a measurement.** A case that does not end with a number produced by this project is not finished.
+- **Reversed decisions stay in the log.** A record where everything is still accepted after a year means nothing was risked.
+- **No real organisation is described.** No architecture, metric or incident from any company appears on this site.
 
 ## The repositories
-
-The project is split across three repositories:
 
 | Repository | What it is |
 |---|---|
@@ -36,7 +59,6 @@ The project is split across three repositories:
 
 Every case links to the commit or module in the backend that backs up what is written. A document with no code behind it is an opinion.
 
-## Contact
+---
 
-- LinkedIn: [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/)
-- GitHub: [github.com/danilotiago](https://github.com/danilotiago)
+*Maintained by [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/).*

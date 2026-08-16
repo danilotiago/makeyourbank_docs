@@ -3,30 +3,53 @@ hide:
   - navigation
 ---
 
-# Sobre
+# Sobre o projeto
 
-## O que é isto
+## O que é o makeyourbank
 
-makeyourbank é um banco de varejo fictício que eu construo e quebro de propósito.
+Um banco de varejo fictício, construído para servir de laboratório de engenharia.
 
-Sou engenheiro de software sênior com mais de 12 anos em pagamentos, crédito e prevenção a fraude: Santander, Itaú, MagaluBank (onde ajudei a construir o PIX do zero) e atualmente Mercado Livre, em segurança de contas e antifraude.
+O sistema implementa o núcleo do que um banco faz: um ledger de partida dobrada, contas, movimentação de dinheiro entre elas, liquidação com sistemas externos e verificação de identidade. Cada capacidade nova entra pelo mesmo caminho: um problema concreto, as opções pesadas, uma decisão registrada e uma medição que comprova.
 
-Essa experiência é a razão de este site existir e também a razão de ele precisar ser fictício. Os problemas interessantes de um banco nunca são públicos. É aqui que consigo registrá-los.
+## Por que ele existe
 
-## As regras que eu cumpro
+Sistemas financeiros são o melhor lugar para estudar concorrência, consistência, idempotência e auditoria, e o pior lugar para experimentar. Dinheiro de gente de verdade não é ambiente de teste.
 
-- **A empresa é inventada. O problema não é.** Todo caso parte de algo que eu realmente encontrei em um sistema de pagamentos em produção, ou de um modo de falha que eu reproduzo deliberadamente para vê-lo acontecer.
-- **Nenhum empregador meu é descrito aqui.** Nenhuma arquitetura, métrica, incidente ou decisão interna de qualquer empresa onde trabalhei aparece neste site.
-- **Nada é publicado sem medição.** Um caso que não termina com um número que eu mesmo produzi não está terminado.
-- **Eu escrevo, depois mando revisar.** O inglês é meu, erros incluídos.
+Um banco fictício remove a restrição sem remover o problema. Aqui dá para forçar uma condição de corrida, quebrar a conservação do dinheiro, derrubar um nó no meio de uma transferência e observar exatamente o que acontece. O que num sistema real seria um incidente, aqui é um capítulo.
 
-## Por que a escrita importa mais que o código
+## Escopo
 
-Engenheiro sênior é contratado por código. Staff, tech lead e arquiteto são contratados por julgamento sob restrição, e julgamento só é visível por escrito. Por isso o artefato aqui é o documento. O repositório existe para provar que o documento não é teoria.
+**Dentro:**
+
+- Ledger de partida dobrada, contas e saldos
+- Movimentação de dinheiro entre contas, com idempotência e reprocessamento
+- Liquidação com arranjos de pagamento externos
+- Prevenção a fraude ao longo do ciclo de vida da conta
+- Observabilidade, SLOs e resposta a incidente
+
+**Fora:**
+
+- Produtos de crédito, câmbio e investimento
+- Conformidade regulatória real: as restrições regulatórias são simuladas, não certificadas
+- Interface completa de cliente
+- Qualquer dado de pessoa real
+
+## Como a documentação funciona
+
+| Artefato | Quando é escrito | O que responde |
+|---|---|---|
+| [Caso](cases/index.md) | Depois, com o resultado medido | O que quebrou, o que foi decidido e quanto custou |
+| [ADR](decisions/index.md) | No momento da decisão | O que foi escolhido e por que as alternativas perderam |
+| [Arquitetura](architecture/index.md) | Continuamente | Como o sistema está desenhado e sob quais restrições |
+
+## As regras da casa
+
+- **A empresa é inventada. Os problemas não são.** Todo caso parte de um modo de falha real de sistemas de pagamento, reproduzido aqui para ser observado.
+- **Nada é publicado sem medição.** Um caso que não termina com um número produzido pelo próprio projeto não está terminado.
+- **Decisões revertidas permanecem no log.** Um registro em que tudo continua aceito depois de um ano significa que nada foi arriscado.
+- **Nenhuma organização real é descrita.** Nenhuma arquitetura, métrica ou incidente de empresa alguma aparece neste site.
 
 ## Os repositórios
-
-O projeto é dividido em três repositórios:
 
 | Repositório | O que é |
 |---|---|
@@ -36,7 +59,6 @@ O projeto é dividido em três repositórios:
 
 Todo caso aponta para o commit ou o módulo do backend que sustenta o que está escrito. Documento sem código que o comprove é opinião.
 
-## Contato
+---
 
-- LinkedIn: [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/)
-- GitHub: [github.com/danilotiago](https://github.com/danilotiago)
+*Mantido por [Danilo Tiago](https://www.linkedin.com/in/danilo-tiago-933254108/).*

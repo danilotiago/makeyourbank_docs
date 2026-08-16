@@ -6,7 +6,7 @@ tags:
 # Caso NNN: <título curto, escrito como uma afirmação>
 
 !!! abstract "Em uma linha"
-    <O problema e a decisão, em uma única frase. Essa linha é a que vai para o LinkedIn.>
+    <O problema e a decisão, em uma única frase. Essa linha é o resumo do caso e é o que aparece no índice da home.>
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ tags:
 
 ## O problema
 
-<O que realmente quebra. Não "podemos ter uma condição de corrida", mas "sob N requisições concorrentes, X aconteceu, e esta é a linha de log". Se você não viu quebrar, vá fazer quebrar antes de escrever esta seção.>
+<O que realmente quebra. Não "podemos ter uma condição de corrida", mas "sob N requisições concorrentes, X aconteceu, e esta é a linha de log". Se o problema não foi observado, ele precisa ser reproduzido antes de esta seção ser escrita.>
 
 ## Restrições e requisitos não funcionais
 
@@ -40,7 +40,7 @@ tags:
 | B | | | | |
 | C (não fazer nada) | | | | |
 
-<Sempre inclua a opção "não fazer nada". Às vezes ela vence, e dizer isso é um sinal forte.>
+<Sempre inclua a opção "não fazer nada". Às vezes ela vence, e registrar isso importa tanto quanto registrar uma mudança.>
 
 ## Decisão
 
@@ -48,7 +48,7 @@ tags:
 
 ## Como eu provei
 
-<A seção obrigatória. Um teste de carga, um benchmark, um p99 antes e depois, uma contagem de lost updates. Inclua o comando, a saída bruta e o gráfico se houver. É esta seção que separa isto de um resumo do blog de outra pessoa.>
+<A seção obrigatória. Um teste de carga, um benchmark, um p99 antes e depois, uma contagem de lost updates. Inclua o comando, a saída bruta e o gráfico se houver. Sem esta seção o caso é opinião.>
 
 ```
 cole aqui o comando e a saída reais
@@ -74,7 +74,7 @@ cole aqui o comando e a saída reais
 
 ## O que eu faria diferente
 
-<Escreva com honestidade. "Errei o nível de isolamento na primeira tentativa" é a frase mais crível que você pode publicar.>
+<O que se descobriu tarde demais. Erros de percurso entram aqui: eles são a parte do documento que não dá para reconstruir depois.>
 
 ## Referências
 

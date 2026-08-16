@@ -11,7 +11,7 @@ tags:
     This case is in progress. Skeleton only: the sections below are the questions to answer, not the answers.
 
 !!! abstract "In one line"
-    <TODO: uma frase. Problema + decisao. Essa linha vira o post.>
+    <TODO: one sentence. Problem + decision.>
 
 | | |
 |---|---|

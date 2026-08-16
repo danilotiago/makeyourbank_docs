@@ -1,10 +1,18 @@
 # makeyourbank
 
-Um sistema de pagamentos de referência, construído como laboratório. Um banco fictício onde problemas reais de pagamentos, crédito e fraude são reproduzidos, decididos, medidos e documentados.
+Um banco de varejo fictício, documentado como se fosse real. O sistema simula contas, movimentação de dinheiro, liquidação e prevenção a fraude; este repositório guarda o registro de engenharia do projeto.
 
 **O documento é a entrega. O código é a evidência.**
 
-📖 **Site:** https://danilotiago.github.io/makeyourbank_docs/ (PT) · `/en/` (EN)
+📖 **Site:** https://danilotiago.github.io/makeyourbank_docs/ (PT) · [`/en/`](https://danilotiago.github.io/makeyourbank_docs/en/) (EN)
+
+## Os repositórios
+
+| Repositório | O que é |
+|---|---|
+| **makeyourbank_docs** (este) | Casos, ADRs, arquitetura, requisitos |
+| [makeyourbank_backend](https://github.com/danilotiago/makeyourbank_backend) | O sistema: ledger, contas, transferências |
+| [makeyourbank_frontend](https://github.com/danilotiago/makeyourbank_frontend) | Interface |
 
 ## Estrutura
 
@@ -28,7 +36,7 @@ Sufixo no nome do arquivo, com o **português como padrão**:
 | `docs/cases/001-foo.md` | `/cases/001-foo/` (português) |
 | `docs/cases/001-foo.en.md` | `/en/cases/001-foo/` (inglês) |
 
-Página sem tradução cai automaticamente no idioma padrão, com a navegação já traduzida. Ou seja: nada quebra se um `.en.md` faltar, mas a meta aqui é que não falte.
+Página sem tradução cai automaticamente no idioma padrão, com a navegação já traduzida. Nada quebra se um `.en.md` faltar.
 
 Os rótulos do menu são traduzidos em `mkdocs.yml`, no bloco `nav_translations` da língua `en`. Ao adicionar uma página nova ao `nav`, adicione também a tradução do rótulo lá.
 
@@ -61,4 +69,4 @@ Configuração única no GitHub: **Settings → Pages → Source: GitHub Actions
 
 ---
 
-*Danilo Tiago. Sem vínculo com, e sem descrever, qualquer empregador passado ou presente.*
+*Banco fictício. Nenhuma organização real é descrita neste projeto, e nenhum dado é de pessoa real.*

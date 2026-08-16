@@ -1,8 +1,8 @@
 # Cases
 
-A case is one engineering problem, followed all the way through: what broke, what I could not change, what I weighed, what I chose, and what the choice cost.
+A case is one makeyourbank engineering problem followed to the end: what broke, what could not be changed, which options were weighed, which one won, and what the choice cost.
 
-Cases are published every two weeks. If a cycle slips, the document still ships without the code. The document is the deliverable.
+Every case ends with a measurement taken inside the project itself. Until that measurement exists, the case stays marked as a draft.
 
 ## By area
 
@@ -22,7 +22,7 @@ Cases are published every two weeks. If a cycle slips, the document still ships 
 
 ### AI in a regulated domain
 
-*Planned: fraud triage with an LLM in the request path, auditability, cost per decision as an NFR.*
+*Planned: fraud triage with an LLM in the request path, auditability, cost per decision as a non-functional requirement.*
 
 ### Observability and reliability
 
@@ -32,6 +32,6 @@ Cases are published every two weeks. If a cycle slips, the document still ships 
 
 ## The shape of every case
 
-Each case follows the same template, on purpose. A fixed structure removes the blank page, and a collection that looks like a system reads better than a collection that looks like a blog.
+Every case follows the same template, on purpose. A fixed structure removes the blank page and keeps the sections that usually get skipped, such as constraints and rejected alternatives.
 
 [See the template](case-template.md)

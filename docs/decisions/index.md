@@ -1,6 +1,6 @@
 # Log de decisões
 
-Toda decisão de arquitetura do makeyourbank, na ordem em que foi tomada. Incluindo as que eu depois reverti, que são as úteis.
+Toda decisão de arquitetura do makeyourbank, na ordem em que foi tomada. Incluindo as que foram revertidas, que costumam ser as mais úteis.
 
 Um ADR é curto de propósito: uma decisão, uma página, sem narrativa. O formato longo mora em [Casos](../cases/index.md).
 

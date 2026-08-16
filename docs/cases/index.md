@@ -1,8 +1,8 @@
 # Casos
 
-Um caso é um problema de engenharia levado até o fim: o que quebrou, o que eu não podia mudar, o que pesei, o que escolhi e quanto a escolha custou.
+Um caso é um problema de engenharia do makeyourbank levado até o fim: o que quebrou, o que não podia ser mudado, quais opções foram pesadas, qual venceu e quanto a escolha custou.
 
-Os casos são publicados a cada duas semanas. Se um ciclo atrasar, o documento sai mesmo sem o código. O documento é a entrega.
+Todo caso termina com uma medição feita dentro do próprio projeto. Enquanto essa medição não existe, o caso fica marcado como rascunho.
 
 ## Por área
 
@@ -32,6 +32,6 @@ Os casos são publicados a cada duas semanas. Se um ciclo atrasar, o documento s
 
 ## O formato de todo caso
 
-Cada caso segue o mesmo modelo, de propósito. Estrutura fixa elimina a página em branco, e uma coleção que parece um sistema lê melhor que uma coleção que parece um blog.
+Todo caso segue o mesmo modelo, de propósito. Estrutura fixa elimina a página em branco e mantém as seções que costumam ser puladas, como restrições e alternativas descartadas.
 
 [Ver o modelo](case-template.md)

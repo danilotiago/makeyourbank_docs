@@ -1,6 +1,6 @@
 # Decision log
 
-Every architectural decision in makeyourbank, in the order it was made. Including the ones I later reversed, which are the useful ones.
+Every architectural decision in makeyourbank, in the order it was made. Including the ones that were later reversed, which tend to be the most useful.
 
 An ADR is short on purpose: one decision, one page, no narrative. The long form lives in [Cases](../cases/index.md).
 

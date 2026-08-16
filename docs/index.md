@@ -5,16 +5,16 @@ hide:
 
 # makeyourbank
 
-**Um sistema de pagamentos de referência, construído como laboratório.**
+**Um banco de varejo fictício, documentado como se fosse real.**
 
-Passei 12 anos construindo sistemas de pagamento, crédito e fraude no Santander, Itaú, MagaluBank (PIX) e Mercado Livre. Não posso publicar nada desse trabalho.
+O makeyourbank simula o núcleo do que um banco faz: abrir contas, mover dinheiro entre elas, liquidar transferências com sistemas externos e defender a plataforma contra fraude. O sistema é pequeno de propósito. A documentação não é.
 
-Então reconstruí os problemas em um lugar onde posso. makeyourbank é um banco fictício onde eu reproduzo as falhas que já encontrei em produção, mais aquelas sobre as quais li e quero ver com meus próprios olhos. Para cada uma, registro as restrições, as opções que pesei, o que escolhi e quanto isso custou.
+Este site é o registro de engenharia do projeto: as decisões tomadas, as alternativas descartadas, os problemas que apareceram e quanto custou resolver cada um.
 
-Duas regras mantêm isso honesto:
+Duas regras governam o que entra aqui:
 
-1. **O documento é a entrega. O código é só a evidência.**
-2. **Todo caso termina com um número que eu mesmo medi.**
+1. **O documento é a entrega. O código é a evidência.** Toda decisão registrada aponta para o commit que a implementa.
+2. **Nada é publicado sem medição.** Um caso sem número medido não está terminado.
 
 ---
 
@@ -34,14 +34,14 @@ Duas regras mantêm isso honesto:
 
 | Seção | O que tem nela |
 |---|---|
-| **[Casos](cases/index.md)** | Formato longo. Um problema de engenharia por caso: contexto, restrições, opções, decisão, resultado medido e o que eu faria diferente. |
-| **[Decisões](decisions/index.md)** | Formato curto. Cada decisão de arquitetura como um ADR, em um log cronológico, incluindo as que eu depois reverti. |
+| **[Casos](cases/index.md)** | Formato longo. Um problema de engenharia por caso: contexto, restrições, opções, decisão, resultado medido e o que faríamos diferente. |
+| **[Decisões](decisions/index.md)** | Formato curto. Cada decisão de arquitetura como um ADR, em um log cronológico, incluindo as que foram revertidas. |
 | **[Arquitetura](architecture/index.md)** | O sistema em si: diagrama de contexto, bounded contexts, requisitos não funcionais. |
 | **[Tags](tags.md)** | Corta tudo na transversal: concorrência, consistência, orientação a eventos, IA, observabilidade, segurança. |
 
-!!! note "Por que um banco fictício"
-    Tudo aqui é inventado no nível da *empresa* e real no nível do *problema*. Nenhum empregador meu aparece nestas páginas, e nenhum sistema deles é descrito. As falhas são reais; o banco não é. Veja [Sobre](about.md).
+!!! note "Sobre a ficção"
+    O makeyourbank não existe. Os problemas documentados aqui existem: vêm de sistemas de pagamento reais ou são reproduzidos deliberadamente em laboratório para serem observados. A empresa é inventada justamente para que os problemas possam ser discutidos abertamente, com código aberto e números publicados.
 
 ---
 
-*Danilo Tiago, Engenheiro de Software Sênior. [LinkedIn](https://www.linkedin.com/in/danilo-tiago-933254108) · [Sobre este projeto](about.md) · Código: [backend](https://github.com/danilotiago/makeyourbank_backend) · [frontend](https://github.com/danilotiago/makeyourbank_frontend)*
+*Código: [backend](https://github.com/danilotiago/makeyourbank_backend) · [frontend](https://github.com/danilotiago/makeyourbank_frontend) · [docs](https://github.com/danilotiago/makeyourbank_docs) · [Sobre o projeto](about.md)*
