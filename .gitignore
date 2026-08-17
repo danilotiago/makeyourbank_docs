@@ -27,3 +27,10 @@ _to_delete/
 # contexto local do agente, nao versionado
 CLAUDE.md
 .claude/
+
+# versao anterior da documentacao, so local
+_arquivo/
+NOTAS-modelo-documentacao.md
+
+# prompts entregues a agentes, so local
+_prompts/
