@@ -1,0 +1,3 @@
+# Admonitions do MkDocs dependem de indentacao de 4 espacos no corpo.
+# O Prettier remove essa indentacao e a caixa sai vazia, sem erro no build.
+docs/

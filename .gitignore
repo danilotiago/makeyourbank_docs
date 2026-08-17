@@ -23,3 +23,7 @@ build/
 
 # lixo temporario (apagar pelo Finder)
 _to_delete/
+
+# contexto local do agente, nao versionado
+CLAUDE.md
+.claude/

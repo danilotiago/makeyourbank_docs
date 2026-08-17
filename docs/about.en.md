@@ -38,9 +38,15 @@ A fictional bank removes the constraint without removing the problem. Here you c
 
 | Artifact | When it is written | What it answers |
 |---|---|---|
-| [Case](cases/index.md) | Afterwards, with the result measured | What broke, what was decided, and what it cost |
+| [PRD](proposals/prd-index.md) | Before any design | Why build it, for whom, how success is measured |
+| [RFC](proposals/rfc-index.md) | Before deciding | How to build it, which options, what is still unknown |
 | [ADR](decisions/index.md) | At the moment of the decision | What was chosen and why the alternatives lost |
+| [Case](cases/index.md) | Afterwards, with the result measured | What broke, what was decided, and what it cost |
+| [Postmortem](operations/postmortem-index.md) | After an incident | What failed, why, and what changes |
+| [Runbook](operations/runbook-index.md) | After the first postmortem | How to respond when it happens again |
 | [Architecture](architecture/index.md) | Continuously | How the system is designed and under which constraints |
+
+Not every piece of work goes through all seven. The criteria for when to use each are in the [documentation model](reference/documentation-model.md).
 
 ## House rules
 

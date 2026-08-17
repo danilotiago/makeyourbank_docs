@@ -38,9 +38,15 @@ Um banco fictício remove a restrição sem remover o problema. Aqui dá para fo
 
 | Artefato | Quando é escrito | O que responde |
 |---|---|---|
-| [Caso](cases/index.md) | Depois, com o resultado medido | O que quebrou, o que foi decidido e quanto custou |
+| [PRD](proposals/prd-index.md) | Antes de qualquer desenho | Por que fazer, para quem, como se mede sucesso |
+| [RFC](proposals/rfc-index.md) | Antes de decidir | Como fazer, quais opções, o que ainda não se sabe |
 | [ADR](decisions/index.md) | No momento da decisão | O que foi escolhido e por que as alternativas perderam |
+| [Caso](cases/index.md) | Depois, com o resultado medido | O que quebrou, o que foi decidido e quanto custou |
+| [Postmortem](operations/postmortem-index.md) | Depois de um incidente | O que falhou, por quê, e o que muda |
+| [Runbook](operations/runbook-index.md) | Depois do primeiro postmortem | Como responder quando acontecer de novo |
 | [Arquitetura](architecture/index.md) | Continuamente | Como o sistema está desenhado e sob quais restrições |
+
+Nem todo trabalho passa pelos sete. O critério de quando usar cada um está no [modelo de documentação](reference/documentation-model.md).
 
 ## As regras da casa
 

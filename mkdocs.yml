@@ -58,15 +58,29 @@ plugins:
           site_description: A reference payment system. Engineering decisions, trade-offs and postmortems from a bank that does not exist.
           nav_translations:
             Início: Home
-            Casos: Cases
+            Propostas: Proposals
+            Modelo de PRD: PRD template
+            Modelo de RFC: RFC template
             Decisões: Decisions
-            Arquitetura: Architecture
-            Sobre: About
-            Modelo de caso: Case template
             Modelo de ADR: ADR template
+            Casos: Cases
+            "001 - Saldo não é uma coluna": "001 - Balance is not a column"
+            Modelo de caso: Case template
+            Operação: Operations
+            Modelo de postmortem: Postmortem template
+            Modelo de runbook: Runbook template
+            Arquitetura: Architecture
             Contexto do sistema: System context
             Requisitos não funcionais: Non-functional requirements
-            "001 - Saldo não é uma coluna": "001 - Balance is not a column"
+            Plano de capacidade: Capacity plan
+            Planos de migração: Migration plans
+            Contratos de dados: Data contracts
+            Modelo de ameaças: Threat model
+            Avaliação de IA: AI model evaluation
+            Referência: Reference
+            Glossário: Glossary
+            Modelo de documentação: Documentation model
+            Sobre: About
 
 markdown_extensions:
   - abbr
@@ -90,18 +104,39 @@ markdown_extensions:
 
 nav:
   - Início: index.md
+  - Propostas:
+      - proposals/index.md
+      - PRDs: proposals/prd-index.md
+      - Modelo de PRD: proposals/prd-template.md
+      - RFCs: proposals/rfc-index.md
+      - Modelo de RFC: proposals/rfc-template.md
+  - Decisões:
+      - decisions/index.md
+      - Modelo de ADR: decisions/adr-template.md
   - Casos:
       - cases/index.md
       - "001 - Saldo não é uma coluna": cases/001-balance-is-not-a-column.md
       - Modelo de caso: cases/case-template.md
-  - Decisões:
-      - decisions/index.md
-      - Modelo de ADR: decisions/adr-template.md
+  - Operação:
+      - operations/index.md
+      - Postmortems: operations/postmortem-index.md
+      - Modelo de postmortem: operations/postmortem-template.md
+      - Runbooks: operations/runbook-index.md
+      - Modelo de runbook: operations/runbook-template.md
   - Arquitetura:
       - architecture/index.md
       - Contexto do sistema: architecture/context.md
       - Requisitos não funcionais: architecture/nfrs.md
-  - Tags: tags.md
+      - Plano de capacidade: architecture/capacity.md
+      - Planos de migração: architecture/migrations.md
+      - Contratos de dados: architecture/data-contracts.md
+      - Modelo de ameaças: architecture/threat-model.md
+      - Avaliação de IA: architecture/evals.md
+  - Referência:
+      - reference/index.md
+      - Glossário: reference/glossary.md
+      - Modelo de documentação: reference/documentation-model.md
+      - Tags: tags.md
   - Sobre: about.md
 
 extra:

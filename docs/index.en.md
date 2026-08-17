@@ -33,11 +33,13 @@ Two rules govern what goes in here:
 ## How to read this site
 
 | Section | What is in it |
-|---|---|
-| **[Cases](cases/index.md)** | Long form. One engineering problem each: context, constraints, options, decision, measured result, and what we would do differently. |
-| **[Decisions](decisions/index.md)** | Short form. Every architectural decision as an ADR, in one chronological log, including the ones that were reversed. |
-| **[Architecture](architecture/index.md)** | The system itself: context diagram, bounded contexts, non-functional requirements. |
-| **[Tags](tags.md)** | Cuts across everything: concurrency, consistency, event-driven, AI, observability, security. |
+| --- | --- |
+| **[Proposals](proposals/index.md)** | What comes before the decision: PRDs (why build it) and RFCs (how to build it, with the questions still open). |
+| **[Decisions](decisions/index.md)** | Every architectural decision as an ADR, in one chronological log, including the ones that were reversed. |
+| **[Cases](cases/index.md)** | Long form. One engineering problem each: context, constraints, options, decision and measured result. |
+| **[Operations](operations/index.md)** | Postmortems from incidents induced in the lab, and the runbooks born out of them. |
+| **[Architecture](architecture/index.md)** | The system itself: C4 context, non-functional requirements, capacity, migrations, data contracts and threats. |
+| **[Reference](reference/index.md)** | Domain glossary and the project's documentation model. |
 
 !!! note "About the fiction"
     makeyourbank does not exist. The problems documented here do: they come from real payment systems, or they are deliberately reproduced in the lab so they can be observed. The company is invented precisely so the problems can be discussed in the open, with the code public and the numbers published.
